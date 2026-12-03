@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T03:05:13+09:00",
+  "updated_at": "2026-12-04T07:02:49+09:00",
   "summary": {
     "total": 2,
     "search_requests": 44,
-    "raw_count": 319,
+    "raw_count": 234,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 255,
-    "rejected_content": 62,
+    "rejected_source": 173,
+    "rejected_content": 59,
     "uncertain_region": 1,
     "job_site_matches": 0,
     "opening_news_matches": 2
@@ -15,11 +15,11 @@
   "results": [
     {
       "region": "김해시",
-      "source": "경남매일",
-      "title": "김해 부족한 의료 공백 메울 '더복음병원' 개원 길 열어야 - 경남매일",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ELUVDRHFZUXBfRF9FVUhmN0JUWk50cmFIZ3dYRTFXbnotWHNObU41dEE4UE5EOFpYS3BEdlF5ZUF4LUFqTUpFa3hVOEZIbHdKY29NeDd2MUZCcGRQYVJOeVJPZzVsb2tsUWc?oc=5",
-      "date": "2026-11-03",
-      "timestamp": 1793692800,
+      "source": "보건신문",
+      "title": "365바른치과, 김해메가마트점 개원…글로벌 임상 경험 바탕 진료 - 보건신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nenpyS1FOUFpXQnVEUFpMN3Bkb2lkQ1BmMmQtb01WWFMzOFJ0OVdLTnNZQlpEMk5YWnQyNWYySDMzVG9BX0p1R2ZUaHNJQ3oxVDdHT1U5dzZjSzYtQ3U2d0Vhdw?oc=5",
+      "date": "2026-12-03",
+      "timestamp": 1796266613,
       "opening": true,
       "date_unknown": false,
       "region_matched": true
