@@ -1,29 +1,18 @@
 {
-  "updated_at": "2026-12-07T13:07:53+09:00",
+  "updated_at": "2026-12-08T17:05:36+09:00",
   "summary": {
-    "total": 2,
+    "total": 1,
     "search_requests": 44,
-    "raw_count": 366,
+    "raw_count": 356,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 278,
-    "rejected_content": 86,
+    "rejected_source": 276,
+    "rejected_content": 79,
     "uncertain_region": 1,
     "job_site_matches": 0,
-    "opening_news_matches": 2
+    "opening_news_matches": 1
   },
   "results": [
-    {
-      "region": "김해시",
-      "source": "보건신문",
-      "title": "365바른치과, 김해메가마트점 개원…글로벌 임상 경험 바탕 진료 - 보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55SXdqeXVNZHlPU2tndWt6TjNZVGRuUFpOVktTNTRlcHVxa2g3a1FQODcwQUItckVLdzJfZzNnQ0t5N212TksyNXllTm9EenlFWWF2Qjg4c2ZBaERnM0VOeldpMXA?oc=5",
-      "date": "2026-12-03",
-      "timestamp": 1796266613,
-      "opening": true,
-      "date_unknown": false,
-      "region_matched": true
-    },
     {
       "region": "지역 확인 필요",
       "source": "한국IT산업뉴스",
