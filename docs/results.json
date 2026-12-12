@@ -1,18 +1,29 @@
 {
-  "updated_at": "2026-12-11T20:58:10+09:00",
+  "updated_at": "2026-12-12T21:15:28+09:00",
   "summary": {
-    "total": 3,
+    "total": 2,
     "search_requests": 44,
-    "raw_count": 247,
+    "raw_count": 244,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 185,
-    "rejected_content": 59,
-    "uncertain_region": 2,
-    "job_site_matches": 1,
+    "rejected_source": 193,
+    "rejected_content": 49,
+    "uncertain_region": 0,
+    "job_site_matches": 0,
     "opening_news_matches": 2
   },
   "results": [
+    {
+      "region": "김해시",
+      "source": "김해뉴스",
+      "title": "인제대, 캄보디아 국립의과대학 교육병원 개원 지원 - 김해뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52SlBYRzgyNnpJTHpXcm9xbkxGN0RoZmFlYkdVVEI1V1RrWjd0aDB4MmhmM0QzU1dzZjlsM0ZXTjlyM19CaVp4dUFlVjZvaEVqRE92YW5ISnFweFdmbUFOX2EybEE3dXphUWFxMmpn?oc=5",
+      "date": "2026-12-12",
+      "timestamp": 1797001565,
+      "opening": true,
+      "date_unknown": false,
+      "region_matched": true
+    },
     {
       "region": "김해시",
       "source": "뉴스경남",
@@ -23,28 +34,6 @@
       "opening": true,
       "date_unknown": false,
       "region_matched": true
-    },
-    {
-      "region": "지역 확인 필요",
-      "source": "경남일보",
-      "title": "“서부의료원 내년 7월 착공, 2030년 상반기 개원 목표” - 경남일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FWTI4endZaHAxTTNUdFhpNEhQMUtndk5ManRTWl9pM0dnU0gySTRuQ2pmZDVlUjhHdElDaTd2Z2hhRDFubEh0ZFRTQnlBZDRfRUZ6ald1NHpSYTFTUnYwcGFrU1dveGg5MlBr?oc=5",
-      "date": "2026-12-09",
-      "timestamp": 1796815430,
-      "opening": true,
-      "date_unknown": false,
-      "region_matched": false
-    },
-    {
-      "region": "지역 확인 필요",
-      "source": "사람인",
-      "title": "더케이교직원나라(주) 2026년 기업정보 | 직원수, 매출액, 복리 ...",
-      "link": "https://www.saramin.co.kr/zf_user/company-info/view/csn/Z0ZTM0dUYzNRdTdrYWNTWGpVckptQT09/company_nm/%EB%8D%94%EC%BC%80%EC%9D%B4%EA%B5%90%EC%A7%81%EC%9B%90%EB%82%98%EB%9D%BC(%EC%A3%BC)",
-      "date": "게시일 확인 필요",
-      "timestamp": 0,
-      "opening": false,
-      "date_unknown": true,
-      "region_matched": false
     }
   ]
 }
