@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T21:15:28+09:00",
+  "updated_at": "2026-12-13T18:56:55+09:00",
   "summary": {
     "total": 2,
     "search_requests": 44,
-    "raw_count": 244,
+    "raw_count": 179,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 193,
-    "rejected_content": 49,
+    "rejected_source": 135,
+    "rejected_content": 42,
     "uncertain_region": 0,
     "job_site_matches": 0,
     "opening_news_matches": 2
