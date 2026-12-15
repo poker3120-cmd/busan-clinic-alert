@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-14T19:36:44+09:00",
+  "updated_at": "2026-12-16T01:36:54+09:00",
   "summary": {
-    "total": 2,
+    "total": 1,
     "search_requests": 44,
-    "raw_count": 273,
+    "raw_count": 154,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 203,
-    "rejected_content": 68,
+    "rejected_source": 104,
+    "rejected_content": 49,
     "uncertain_region": 0,
     "job_site_matches": 0,
-    "opening_news_matches": 2
+    "opening_news_matches": 1
   },
   "results": [
     {
@@ -20,17 +20,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52SlBYRzgyNnpJTHpXcm9xbkxGN0RoZmFlYkdVVEI1V1RrWjd0aDB4MmhmM0QzU1dzZjlsM0ZXTjlyM19CaVp4dUFlVjZvaEVqRE92YW5ISnFweFdmbUFOX2EybEE3dXphUWFxMmpn?oc=5",
       "date": "2026-12-12",
       "timestamp": 1797001565,
-      "opening": true,
-      "date_unknown": false,
-      "region_matched": true
-    },
-    {
-      "region": "김해시",
-      "source": "뉴스경남",
-      "title": "김해한솔재활요양병원, 개원 26주년 지역 중증환자 의료·돌봄의 중심으로 새로운 도약 - 뉴스경남",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wVl9PSjktendnbFF1c21MZkJVMjlvY0xJdjJnN1FuckxEZ2kyRnRDLWplMGtDOVF2Y1JCSS0temJLRU9qdTRBQ2dnamF2YlR2OWZiOGJndHdnRmNUYnF5aUc3UUZQOVo3?oc=5",
-      "date": "2026-11-15",
-      "timestamp": 1794706560,
       "opening": true,
       "date_unknown": false,
       "region_matched": true
