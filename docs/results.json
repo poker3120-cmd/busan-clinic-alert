@@ -1,18 +1,29 @@
 {
-  "updated_at": "2026-12-16T19:08:29+09:00",
+  "updated_at": "2026-12-17T12:08:16+09:00",
   "summary": {
-    "total": 1,
+    "total": 2,
     "search_requests": 44,
-    "raw_count": 153,
+    "raw_count": 220,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 93,
-    "rejected_content": 59,
+    "rejected_source": 156,
+    "rejected_content": 62,
     "uncertain_region": 0,
     "job_site_matches": 0,
-    "opening_news_matches": 1
+    "opening_news_matches": 2
   },
   "results": [
+    {
+      "region": "김해시",
+      "source": "쿠키뉴스",
+      "title": "김해 첫 재활 전문 ‘리워크한솔병원’ 21일 개원 - 쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zVU1IcTRUdndCNVZTVHlhbmJKWU1SYXEzeUxnaFIxaTdZeS1JRVV4R0pDS0dOb3psb0N3YS11MnNSQUFIN3k0dkItcldIclZyRXN4YTBpRjFWWHlmV011b2lfcw?oc=5",
+      "date": "2026-12-17",
+      "timestamp": 1797474971,
+      "opening": true,
+      "date_unknown": false,
+      "region_matched": true
+    },
     {
       "region": "김해시",
       "source": "김해뉴스",
