@@ -1,18 +1,29 @@
 {
-  "updated_at": "2026-12-20T10:45:46+09:00",
+  "updated_at": "2026-12-21T10:56:45+09:00",
   "summary": {
-    "total": 2,
+    "total": 3,
     "search_requests": 44,
-    "raw_count": 443,
+    "raw_count": 449,
     "errors": 0,
     "rejected_region": 0,
-    "rejected_source": 346,
-    "rejected_content": 95,
+    "rejected_source": 355,
+    "rejected_content": 91,
     "uncertain_region": 0,
     "job_site_matches": 0,
-    "opening_news_matches": 2
+    "opening_news_matches": 3
   },
   "results": [
+    {
+      "region": "김해시",
+      "source": "경남매일",
+      "title": "김해 리워크한솔병원 개원 준비 점검 - 경남매일",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaVFQUlFLMGJJWWVqSDltWDJkcEdXam1LMzRMQjZKX0FzVmlib3J3cEk3enpsdWdiY05kVHdjTm1vRW5hT0ZNLXdHeW5nemptaXF1TThDQ2xhWEFoaFRIYnUxckRqYld3RHc?oc=5",
+      "date": "2026-12-20",
+      "timestamp": 1797777586,
+      "opening": true,
+      "date_unknown": false,
+      "region_matched": true
+    },
     {
       "region": "김해시",
       "source": "경남도민일보",
